@@ -1,2 +1,13 @@
-# Auto detect text files and perform LF normalization
 * text=auto
+
+*.stl binary
+*.step binary
+*.stp binary
+*.f3d binary
+*.f3z binary
+*.3mf binary
+*.mp4 binary
+
+*.stl linguist-generated=true
+*.step linguist-generated=true
+images/*.svg linguist-generated=true

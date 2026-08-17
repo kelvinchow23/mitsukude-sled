@@ -1,0 +1,39 @@
+# Fusion 360 / CAD
+*.f3d.bak
+*.f3z.bak
+AutodeskWebServicesLog/
+*.dwl
+*.dwl2
+
+# Slicer output
+*.gcode
+*.bgcode
+*.3mf.bak
+slicer-projects/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Python (diagram generator)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Scratch
+scratch/
+tmp/
+
+# Working folder for files pending deletion
+_to_delete/
+
+# Raw cut videos — over GitHub's 100 MB limit and they don't embed inline anyway.
+# Compress them or host them, then remove these lines.
+images/*.mp4
